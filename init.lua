@@ -747,7 +747,7 @@ do
     --    https://github.com/mrcjkb/rustaceanvim
     --
     -- But for many setups, the LSP (`rust_analyzer`) will work just fine
-    rust_analyzer = {},
+    -- rust_analyzer = {},
 
     stylua = {}, -- Used to format Lua code
 
@@ -837,7 +837,7 @@ do
         c = true,
         cpp = true,
         cuda = true,
-        rust = true,
+        -- rust = true,
       }
       if enabled_filetypes[vim.bo[bufnr].filetype] then
         return { timeout_ms = 500 }
@@ -850,7 +850,7 @@ do
     },
     -- You can also specify external formatters in here.
     formatters_by_ft = {
-      rust = { 'rustfmt' },
+      -- rust = { 'rustfmt' },
       -- Conform can also run multiple formatters sequentially
       -- python = { "isort", "black" },
       --
